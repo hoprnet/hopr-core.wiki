@@ -21,8 +21,8 @@ Instead of sending the transaction directly to the relayer, the sender encrypts 
 The repeated application of that mechanism along the chosen path yields that the nodes between sender and receiver only get payed if they have forwarded the packet as intended by the sender.
 
 ### Withholding the acknowledgement message
-// TODO
-// *r_i+2* has no incentive to withhold acknowledgement since 
+% TODO
+% *r_i+2* has no incentive to withhold acknowledgement since 
 
 ### Sending incorrect acknowledgements
 
