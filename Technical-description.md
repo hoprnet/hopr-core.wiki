@@ -1,4 +1,4 @@
-## Overview
+### Overview
 * SPHINX cryptographic packet format
 
-## Definition
+### Definition
