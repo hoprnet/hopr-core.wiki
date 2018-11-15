@@ -1,5 +1,8 @@
 ### Overview
+The sender creates a packet 
 * SPHINX cryptographic packet format
+*
 
 ### Definition
-Assume a set of nodes where *r_0, r_1, r_2, r_3* are nodes that are part of the network. Assume further that the packet is sent from *r_0 -> r_1 -> r_2 -> r_3*
+Let *r_0, r_1, r_2, r_3* be nodes that are connected to each other over some network. Assume that a packet is sent from *r_0* to *r_1* to *r_2* to *r_3* where *r_3* is the final receiver of the message.
+
