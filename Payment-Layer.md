@@ -19,3 +19,11 @@ Since on-chain operations are not only quite expensive but also take a long time
 Instead of sending the transaction directly to the relayer, the sender encrypts it by using a key that is shared by the relayer and the next hop. So, whenever a relay node receives a packet and tries to decrypt the embedded transaction, that node needs the key half of the subsequent hop to derive the required decryption key to redeem the included transaction. Since the next node on is also interested in some compensation for its relaying service, it will only accept resp. acknowledge the reception of a packet in case it includes a valid transaction.
 
 The repeated application of that mechanism along the chosen path yields that the nodes between sender and receiver only get payed if they have forwarded the packet as intended by the sender.
+
+### Withholding the acknowledgement message
+// TODO
+// *r_i+2* has no incentive to withhold acknowledgement since 
+
+### Sending incorrect acknowledgements
+
+### Collusion of two subsequent hops
