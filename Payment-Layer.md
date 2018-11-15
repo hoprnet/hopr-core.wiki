@@ -1,5 +1,5 @@
 ### Overview
-The sender chooses a random path through the network and creates an appropriate packet that follows the SPHINX packet format. In addition to the message and the routing information, the sender includes a transaction that transfers the relay fees to the first node. The protocol then incentivises that first node to pick the relay fees and forward the packet together with a transaction that transfers the rest of the money to the next node on the path.
+The sender chooses a random path through the network and creates an appropriate packet according to the SPHINX packet format. In that packet, the sender embeds a transaction that transfers the fees required for forwarding the packet along the chosen path to the first node. The protocol then incentivises that first node to pick only its share of the total relay fees and forward the remaining fees to the next node.
 
 ### Definition
 Let *r_0, r_1, r_2, r_3* be nodes that are connected to each other over some network. Assume that a packet is sent from *r_0* to *r_1* to *r_2* to *r_3* where *r_3* is the final receiver of the message.
