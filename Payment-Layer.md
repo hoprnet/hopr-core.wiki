@@ -1,10 +1,4 @@
-### Overview
 The sender chooses a random path through the network and creates an appropriate packet according to the SPHINX packet format. In that packet, the sender embeds a transaction that transfers the fees required for forwarding the packet along the chosen path to the first node. The protocol then incentivises that first node to pick only its share of the total relay fees and forward the remaining fees to the next node.
-
-### Definition
-Let *r_0, r_1, r_2, r_3* be nodes that are connected to each other over some network. Assume that a packet is sent from *r_0* to *r_1* to *r_2* to *r_3* where *r_3* is the final receiver of the message.
-
-Assume furthermore that there is some kind of public key infrastructure allowing each node *r_i* to receive the public key of another *r_i'*.
 
 ### Objective
 The aim of the payment layer is to reward relay nodes along the path for their forwarding service. As the sender only wants to pay them in case they have indeed forwarded the message to the next hop, there need to be a way to reach consensus between sender and receiver whether a message has been forwarded to the next hop or not. In case both of them agree, that the message has been forwarded as intended, there should be a money transfer towards the relayer.
