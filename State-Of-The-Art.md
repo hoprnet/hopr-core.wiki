@@ -30,7 +30,7 @@ The advantage of that construction is that it only uses slow asymmetric cryptogr
 
 A big problem of that construction is that sticking to one circuit for some amount of time gives a potential adversary the opportunity to perform timing analyses on packets sent through that circuit.
 
-Circuit switching is used by [TOR](https://torproject.org).
+A famous application that uses packet switching is [TOR](https://torproject.org).
 
 #### Packet Switching
 In contrast to circuit switching, each packet is routed separately through the network. Once a party wants to send a message through the network, it splits the message in pieces that have a previously specified length and sends each message independently over randomly chosen paths through the network.
