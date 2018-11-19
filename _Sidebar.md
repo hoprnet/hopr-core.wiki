@@ -1,4 +1,6 @@
+[State of the art](./State-Of-The-Art)
+
 Packet
 * [Network Layer](./Message-Delivery)
-* [Message Layer](https://cypherpunks.ca/~iang/pubs/Sphinx_Oakland09.pdf)
+* [Message Layer](./Packet-Format)
 * [Payment Layer](./Payment-Layer)
