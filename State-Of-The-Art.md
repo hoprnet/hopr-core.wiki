@@ -3,7 +3,7 @@ The goal of privacy-preserving messaging, or often anonymous messaging, is to hi
 
 The following preceeding sections describe common mechanisms to achieve that goal.
 
-### Broadcast
+### Broadcasting
 A naive approach to hide the actual recipient is to broadcast the message to all possible recipients. This leads to a huge anonymity set for the receiver and there a very strong receiver anonymity. However, this scheme doesn't hide the sender of packet since the packet is not altered during its journey through the network and an adversary that is able to observe the whole network will be able to track the path of the message to its origin.
 
 The biggest disadvantage of that scheme is that message overhead and computational complexity for the participants grow with the number of participants since each participant receives all messages sent through network and each incoming message need to be decoded to check whether that node is the recipient of that message.
