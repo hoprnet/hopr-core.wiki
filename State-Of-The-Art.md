@@ -1,5 +1,5 @@
 # Privacy-Preserving Message Delivery
-The goal of privacy-preserving messaging, or often anonymous messaging, is to hide the relationship between sender and receiver of a message. This is necessary since it suffices in some cases it may happen that capturing metadata allows adversaries to derive the content of encrypted message.
+The goal of privacy-preserving messaging, or often anonymous messaging, is to hide the relationship between sender and receiver of a message. This is necessary since, in some cases, it may happen that capturing metadata allows adversaries to derive the content of encrypted message.
 
 The following preceeding sections describe common mechanisms to achieve that goal.
 
@@ -22,22 +22,22 @@ The messages are prepared in a way such that each node is only able to derive th
 It is necessary to switch a path that a packet takes before it is received by the intended recipient. There exist multiple ways to do this. Each of them comes with several advantages and disadvantages.
 
 #### Circuit Switching
-Circuit switching means that the sender selects a predefined number of nodes and use them to create a path through the network. The sender establishes therefore a secure connection to the first node and asks that node to extend the path to the next node by forwarding a connection request to the next node. That mechanism is then repeated for the preceeding nodes along that path such that the sender possesses afterwards a shared secret with each of the nodes along the path.
+Circuit switching means that the sender selects a predefined number of nodes and uses them to create a path through the network. The sender establishes a secure connection to the first node. Then asks that node to extend the path to the next node by forwarding a connection request to the next node. That mechanism is then repeated for the preceeding nodes along that path such that the sender possesses a shared secret with each of the nodes along the path.
 
-That path, which is also called circuit, is then used for some amount of time to encrypt all upcoming messages. After that amount of time, the sender selects a new path and negotiates a shared secret with each node of the new path.
+That path, which is also called a circuit, is then used for some amount of time to encrypt all upcoming messages. After that amount of time, the sender selects a new path and negotiates a shared secret with each node of the new path.
 
-The advantage of that construction is that it only uses slow asymmetric cryptography during the establishment of a new circuit. Apart from that, this construction gets along with fast symmetric crypto.
+The advantage of that construction is that it only uses slow asymmetric cryptography during the establishment of a new circuit. Apart from that, this construction gets along with fast symmetric cryptography.
 
 A big problem of that construction is that sticking to one circuit for some amount of time gives a potential adversary the opportunity to perform timing analyses on packets sent through that circuit.
 
-A famous application that uses packet switching is [TOR](https://torproject.org).
+A famous application that uses circuit switching is [TOR](https://torproject.org).
 
 #### Packet Switching
 In contrast to circuit switching, each packet is routed separately through the network. Once a party wants to send a message through the network, it splits the message in pieces that have a previously specified length and sends each message independently over randomly chosen paths through the network.
 
-The advantage is that this construction does not allow any timing analyses to deanonymize sender and/or receiver since each packet takes different route.
+The advantage is that this construction does not allow any timing analyses to deanonymize sender and/or receiver since each packet takes different routes.
 
-A disadvantage of that construction is increased computational overhead since each packet requires several asymmetric cryptographic operations to create the packet and at each hop to derive the keys required to determine the address of the next hop. It also leads to an unpredictable order in which the fragments of the message receive at the final receiver.
+A disadvantage of this construction is increased computational overhead since each packet requires several asymmetric cryptographic operations to create the packet and at each hop to derive the keys required to determine the address of the next hop. It also leads to an unpredictable order in which the fragments of the message receive at the final receiver.
 
 Packet switching is used by HOPR and constructions based on [I2P](https://geti2p.net) like [Monero Chat](https://www.getmonero.org/resources/moneropedia/message.html).
 
