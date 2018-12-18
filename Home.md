@@ -4,7 +4,6 @@ Welcome to the Wiki of Hopr 🎉
 - [Background](#background)
 - [Key Features](#key-features)
 - [Technical Description](#technical-description)
-- [Usage](#usage)
 
 
 ## Background
@@ -32,29 +31,8 @@ If there is **no incentive** to run a service that provides anonymity, people th
 
 \* The blockchain needs to support basic smart contracts.
 
-## State of the art
-|   | [TOR](https://torproject.org) | [Whisper](https://github.com/ethereum/wiki/wiki/Whisper) | [Orchid](https://www.orchid.com/) | [HOPR](#) | 
-| - | --- | ------- | ------ | ---- |
-| Asymptotic message overhead | O(# of hops) | O((# of participants) ^ 2 * TTL) | O(# of hops) | O(# of hops) |
-| Decentral | partially* | ✅ | ✅ | ✅ |
-| Sender anonymity | ✅** | ❌ | ?? | ✅ |
-| Receiver anonymity  | ✅** | ✅ | ?? | ✅ |
-| Incentivations | ❌ | ❌ | ✅ | ✅ |
-| Privacy-preserving Incentivations | N/A | N/A | ❌*** | ✅ |
-
-Note: the message overhead is given in [Big-O Notation](https://en.wikipedia.org/wiki/Big_O_notation) to express the asymptotic amount of messages that are necessary to send a message through the network.
-
-\* Not fully decentral due to central directory service. \
-\*\* If entry node and exit node don't collude. \
-\*\*\* Probably in a future version according to the [whitepaper](https://www.orchid.com/whitepaper.pdf).
-
-For further details, have a look at a [more detailed comparison](../../wiki/State-Of-The-Art).
-
-
-
 ## Technical Description
 The construction consists of two layers: one for message delivery and one for payments. Messages are embedded within [SPHINX packet format](https://cypherpunks.ca/~iang/pubs/Sphinx_Oakland09.pdf) that provably hides the relation between sender and receiver. The payment layer uses off-chain payments via payment channels and node operators need to stake assets to process transactions.
-
 
 The protocol consists of multiple layers:
 * The [network layer](./Message-Delivery) establishes a peer-to-peer connection between the nodes. To achieve that, the implementation uses [libp2p](https://libp2p.io) in combination with [WebRTC](https://webrtc.org) to bypass NATs. This allows each node to become a relay node and earn money.
