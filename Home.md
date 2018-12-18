@@ -1,8 +1,8 @@
 Welcome to the Wiki of Hopr 🎉
 
 ## Table of contents
-- [Wiki](#background)
-- [Key features](#key-features)
+- [Background](#background)
+- [Key Features](#key-features)
 - [Technical Description](#technical-description)
 - [Usage](#usage)
 
