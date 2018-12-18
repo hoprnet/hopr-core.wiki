@@ -28,6 +28,7 @@ Agnostic to the choice of token / coin / blockchain*
 * The blockchain needs to support basic smart contracts.
 
 State of the art
+```
 TOR	Whisper	Orchid	HOPR
 Asymptotic message overhead	O(# of hops)	O((# of participants) ^ 2 * TTL)	O(# of hops)	O(# of hops)
 Decentral	partially*	✅	✅	✅
@@ -35,6 +36,7 @@ Sender anonymity	✅**	❌	??	✅
 Receiver anonymity	✅**	✅	??	✅
 Incentivations	❌	❌	✅	✅
 Privacy-preserving Incentivations	N/A	N/A	❌***	✅
+```
 Note: the message overhead is given in Big-O Notation to express the asymptotic amount of messages that are necessary to send a message through the network.
 
 * Not fully decentral due to central directory service. 
