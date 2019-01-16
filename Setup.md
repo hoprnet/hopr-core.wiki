@@ -18,6 +18,10 @@
     "fundAccountPrivateKey": "YOUR_PRIVATE_KEY"
 ```
 
+Now either grab some ropsten test ether at the facuet or send yourself some from another account.
+
+Note: it is heavily recommended to `NOT` use this account for mainnet ether as the private key is stored unencrypted in a text file! For development purposes only!
+
 # Infura
 
 1. Navigate to [Infura](infura.io) to create a new account or login with your existing account.
