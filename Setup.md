@@ -23,13 +23,16 @@ Required software packages:
 ## Instructions:
 
 1. Install: [Chocolatey](https://chocolatey.org/install)
-2. Run: `choco install git.install` (via cmd or PowerShell)
-3. Run: `choco install nvm` 
-4. Run: `nvm install 11.3`
-5. Run: `nvm use 11.3`
+2. Install [solc](https://www.codeooze.com/blockchain/solc-hello-world/) (Solidity Compiler)
+3. Install [VS Code](https://code.visualstudio.com/download)
+
+Open up PowerShell or cmd:
+
+4. Run: `choco install git.install` (via cmd or PowerShell)
+5. Run: `choco install nvm` 
+6. Run: `nvm install 11.3`
+7. Run: `nvm use 11.3`
 
 You may have to restart cmd/Powershell or refresh your environment (`refreshenv`) in between the steps above.
 
-6. Install [solc](https://www.codeooze.com/blockchain/solc-hello-world/) (Solidity Compiler)
-7. Install [VS Code](https://code.visualstudio.com/download)
 
