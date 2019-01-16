@@ -19,11 +19,12 @@ Required software packages:
 * Node (using [NVM](https://github.com/coreybutler/nvm-windows) to install and manage node versions)
 * Windows Build Tools
 * Visual Studio Code (recommended or your IDE of choice)
+* solc (Solidity Compiler)
 
 ## Instructions:
 
 1. Install: [Chocolatey](https://chocolatey.org/install)
-2. Install [solc](https://www.codeooze.com/blockchain/solc-hello-world/) (Solidity Compiler)
+2. Install [solc](https://www.codeooze.com/blockchain/solc-hello-world/)
 3. Install [VS Code](https://code.visualstudio.com/download)
 
 Open up PowerShell or cmd:
