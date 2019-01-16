@@ -29,10 +29,11 @@ Required software packages:
 Open up PowerShell or cmd:
 
 4. Run: `choco install git.install` (via cmd or PowerShell)
-5. Run: `choco install nvm` 
+5. Run: `choco install nvm` ([NVM](https://github.com/coreybutler/nvm-windows): Node Version Manager)
 6. Run: `nvm install 11.3`
 7. Run: `nvm use 11.3`
 
 You may have to restart cmd/Powershell or refresh your environment (`refreshenv`) in between the steps above.
+
 
 
