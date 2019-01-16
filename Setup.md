@@ -1,10 +1,15 @@
 🚧 Setup required per your environment  👷‍♂️
 
 ## Table of contents
+- [Private Key Generation](#Private Key Generation)
+- [Infura](#Infura)
 - [Linux](#Linux)
 - [Mac](#Mac)
 - [Windows](#Windows)  
 
+# Private Key Generation
+
+# Infura
 
 # Linux
 
