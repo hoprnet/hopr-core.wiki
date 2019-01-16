@@ -18,7 +18,7 @@
     "fundAccountPrivateKey": "YOUR_PRIVATE_KEY"
 ```
 
-Now either grab some ropsten test ether at the facuet or send yourself some from another account.
+Now either grab some ropsten test ether at the [facuet](https://faucet.ropsten.be/) or send yourself some from another account.
 
 Note: it is heavily recommended to `NOT` use this account for mainnet ether as the private key is stored unencrypted in a text file! For development purposes only!
 
