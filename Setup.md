@@ -18,7 +18,7 @@ Required software packages:
 * Git
 * Node (using [NVM](https://github.com/coreybutler/nvm-windows) to install and manage node versions)
 * Windows Build Tools
-* Visual Studio Code (recommended, or your flavor of IDE)
+* Visual Studio Code (recommended or your IDE of choice)
 
 ## Instructions:
 
