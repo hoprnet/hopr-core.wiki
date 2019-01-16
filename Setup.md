@@ -14,7 +14,7 @@
 1. Head over to [Infura](infura.io) to create a new account or login with your existing account.
 2. If you're not already, navigate to your `Dashboard`
 3. Create a new project (near the top mid of the webpage) and name it `Hopr`
-4. Save your `Project ID` (aka API Key) somewhere useful
+4. Save your `Project ID` (aka API Key) this used in the `.secrets.json` file under the `infuraApiKey` key:string pair
 5. Whitelist the contract address specified in the `README` page
 
 # Linux
