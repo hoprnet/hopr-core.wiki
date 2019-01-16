@@ -50,7 +50,7 @@ Note: You may have to restart cmd/Powershell or refresh your environment (`refre
 
 At this point, `yarn install` should run successfully. 
 
-Follow the rest of the steps located in the [README](../) to run Hopr
+Follow the rest of the steps located in the [README](../#executing) to run Hopr
 
 
 
