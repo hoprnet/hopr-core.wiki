@@ -19,3 +19,6 @@ Required software packages:
 * Node
 * Windows Build Tools
 * Visual Studio Code (recommended, or your flavor of IDE)
+
+# Instructions:
+
