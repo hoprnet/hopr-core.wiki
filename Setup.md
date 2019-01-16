@@ -6,11 +6,11 @@ Setup required per your environment👷‍♂️
 - [Windows](#Windows)
 
 
-## Linux
+# Linux
 
-## Mac
+# Mac
 
-## Windows
+# Windows
 
 The following Windows setup goes faster when one utilizes Chocolatey (a Windows Package Manager).
 
@@ -20,5 +20,5 @@ Required software packages:
 * Windows Build Tools
 * Visual Studio Code (recommended, or your flavor of IDE)
 
-# Instructions:
+## Instructions:
 
