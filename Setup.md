@@ -16,7 +16,7 @@ The following Windows setup goes faster when one utilizes Chocolatey (a Windows 
 
 Required software packages:
 * Git
-* Node (using nvm to install and manage node versions)
+* Node (using [NVM](https://github.com/coreybutler/nvm-windows) to install and manage node versions)
 * Windows Build Tools
 * Visual Studio Code (recommended, or your flavor of IDE)
 
@@ -28,8 +28,8 @@ Required software packages:
 
 Open up PowerShell or cmd:
 
-4. Run: `choco install git.install` (via cmd or PowerShell)
-5. Run: `choco install nvm` ([NVM](https://github.com/coreybutler/nvm-windows): Node Version Manager)
+4. Run: `choco install git.install`
+5. Run: `choco install nvm` 
 6. Run: `nvm install 11.3`
 7. Run: `nvm use 11.3`
 
