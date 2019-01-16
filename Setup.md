@@ -9,12 +9,24 @@
 
 # PrivateKeyGeneration
 
+1. Navigate to [Vanity ETH](https://vanity-eth.tk/) to quickly create a `testnet` Ethereum key pair value. 
+2. Scroll to the bottom, click `generate`
+3. Click to show and access the `private key` value
+4. Copy both the public address and private key into the `.secrets.json` file
+```
+    "fundAccountEthAddress": "YOUR_ETHEREUM_ADDRESS",
+    "fundAccountPrivateKey": "YOUR_PRIVATE_KEY"
+```
+
 # Infura
 
-1. Head over to [Infura](infura.io) to create a new account or login with your existing account.
+1. Navigate to [Infura](infura.io) to create a new account or login with your existing account.
 2. If you're not already, navigate to your `Dashboard`
 3. Create a new project (near the top mid of the webpage) and name it `Hopr`
 4. Save your `Project ID` (aka API Key) this used in the `.secrets.json` file under the `infuraApiKey` key:string pair
+```
+    "infuraApiKey": "INFURA_PRODUCT_ID",
+```
 5. Whitelist the contract address specified in the `README` page
 
 # Linux
