@@ -6,8 +6,8 @@ Setup required per your environment👷‍♂️
 - [Windows](#Windows)
 
 
-#Linux
+## Linux
 
-#Mac
+## Mac
 
-#Windows
+## Windows
