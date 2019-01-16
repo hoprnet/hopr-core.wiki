@@ -1,7 +1,7 @@
 🚧 Setup required per your environment  👷‍♂️
 
 ## Table of contents
-- [Private Key](#PrivateKey)
+- [Private Key](#Private Key)
 - [Infura](#Infura)
 - [Linux](#Linux)
 - [Mac](#Mac)
