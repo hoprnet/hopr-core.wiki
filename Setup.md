@@ -34,7 +34,14 @@ Open up PowerShell or cmd:
 6. Run: `nvm install 11.3`
 7. Run: `nvm use 11.3`
 
-You may have to restart cmd/Powershell or refresh your environment (`refreshenv`) in between the steps above.
+Verify node is working via: `node --version`
+Note: You may have to restart cmd/Powershell or refresh your environment (`refreshenv`) in between the steps above.
+
+## Prepping Node 11.X
+
+8. Run: `npm install --global windows-build-tools`
+9. Run: `npm install --global yarn`
+
 
 
 
