@@ -1,9 +1,9 @@
-Setup required per your environment👷‍♂️
+🚧 Setup required per your environment  👷‍♂️
 
 ## Table of contents
 - [Linux](#Linux)
 - [Mac](#Mac)
-- [Windows](#Windows)
+- [Windows](#Windows)  
 
 
 # Linux
