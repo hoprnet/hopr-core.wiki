@@ -1,9 +1,16 @@
 Welcome to the Wiki of Hopr 🎉
 
 ## Table of contents
+- [Table of contents](#table-of-contents)
 - [Background](#background)
-- [Key Features](#key-features)
-- [Planned Features](#planned-featues)
+- [Definitions:](#definitions)
+  - [Integrity](#integrity)
+  - [Confidentiality](#confidentiality)
+  - [Sender anonymity](#sender-anonymity)
+  - [Receiver anonymity](#receiver-anonymity)
+  - [Sender-receiver anonymity](#sender-receiver-anonymity)
+- [Key features](#key-features)
+- [Planned features](#planned-features)
 - [Technical Description](#technical-description)
 
 
