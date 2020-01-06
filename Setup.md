@@ -12,7 +12,7 @@
 1. Navigate to [Vanity ETH](https://vanity-eth.tk/) to quickly create a `testnet` Ethereum key pair value. 
 2. Scroll to the bottom, click `generate`
 3. Click to show and access the `private key` value
-4. Copy both the public address and private key into the `.secrets.json` file
+4. Copy both the public address and private key into the `.secrets.json` file - make sure to prefix both address and private key with `0x` (the vanity generator does not do this)ˆ
 ```
     "fundAccountEthAddress": "YOUR_ETHEREUM_ADDRESS",
     "fundAccountPrivateKey": "YOUR_PRIVATE_KEY"
