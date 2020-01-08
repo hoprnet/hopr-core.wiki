@@ -47,10 +47,12 @@ Install the package manager [Brew](https://brew.sh/)
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-Install Git and solc (the Solidity compiler)
+Install Git and solc (the Solidity compiler) and optionally NVM, the Node.js Version Manager
 ```
 $ brew install git 
 $ brew install solidity
+# optional:
+$ brew install nvm
 ```
 
 
