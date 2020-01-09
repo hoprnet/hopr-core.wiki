@@ -9,7 +9,7 @@
   - [Prepping Node 11.X](#prepping-node-11x)
 
 # PrivateKeyGeneration
-This step is only required for the public testnet (seriously, try the local testnet first ;), the local testnet works with default accounts which are already set up in the default `.env` file and with the accounts that Ganache automatically credited for you.
+This step is only required for the public testnet (seriously, try the local testnet first!), the local testnet works with default accounts which are already set up in the default `.env` file and with the accounts that Ganache automatically credited for you.
 
 1. Navigate to [Vanity ETH](https://vanity-eth.tk/) to quickly create a `testnet` Ethereum key pair value. 
 2. Scroll to the bottom, click `generate`
@@ -20,7 +20,7 @@ This step is only required for the public testnet (seriously, try the local test
     "fundAccountPrivateKey": "YOUR_PRIVATE_KEY"
 ```
 
-Now either grab some ropsten test ether at the [facuet](https://faucet.ropsten.be/) or send yourself some from another account.
+Now either visit the [Kovan faucet](https://gitter.im/kovan-testnet/faucet#) or the [Ropsten facuet](https://faucet.ropsten.be/) to get some free testnet Ether or send yourself some from another account. If you do not have the address associated with the private key in your `.env` file, you can use tools such as [MyEtherWallet](https://www.myetherwallet.com/access-my-wallet) to get the address from a private key.
 
 Note: it is heavily recommended to **NOT** use this account for mainnet ether as the private key is stored unencrypted in a text file! For development purposes only!
 
