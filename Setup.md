@@ -1,11 +1,14 @@
 🚧 Setup required per your environment  👷‍♂️
 
 ## Table of contents
-- [Private Key Generation](#PrivateKeyGeneration)
-- [Infura](#Infura)
-- [Linux](#Linux)
-- [Mac](#Mac)
-- [Windows](#Windows)  
+- [PrivateKeyGeneration](#privatekeygeneration)
+- [Infura](#infura)
+- [Linux](#linux)
+- [Mac / OSX](#mac--osx)
+  - [Instruction](#instruction)
+- [Windows](#windows)
+  - [Instructions:](#instructions)
+  - [Prepping Node 11.X](#prepping-node-11x)
 
 # PrivateKeyGeneration
 
@@ -20,26 +23,50 @@
 
 Now either grab some ropsten test ether at the [facuet](https://faucet.ropsten.be/) or send yourself some from another account.
 
-Note: it is heavily recommended to `NOT` use this account for mainnet ether as the private key is stored unencrypted in a text file! For development purposes only!
+Note: it is heavily recommended to **NOT** use this account for mainnet ether as the private key is stored unencrypted in a text file! For development purposes only!
 
 # Infura
 
-1. Navigate to [Infura](infura.io) to create a new account or login with your existing account.
+1. Navigate to [Infura](https://infura.io) to create a new account or login with your existing account.
 2. If you're not already, navigate to your `Dashboard`
 3. Create a new project (near the top mid of the webpage) and name it `Hopr`
-4. Save your `Project ID` (aka API Key) this used in the `.secrets.json` file under the `infuraApiKey` key:string pair
-```
-    "infuraApiKey": "INFURA_PRODUCT_ID",
-```
-5. Whitelist the contract address specified in the `README` page
+4. Save your `Project ID` (aka API Key)
 
 # Linux
 
-# Mac
+# Mac / OSX
+
+Required software packages:
+* XCode Command-Line Tools
+* Git
+* solc (Solidity Compiler)
+
+## Instruction
+
+Open a terminal and run `xcode-select --install` and/or follow these [instructions](https://railsapps.github.io/xcode-command-line-tools.html) to install the XCode Command-line tools.
+
+```
+$ xcode-select --install
+```
+
+Install the package manager [Brew](https://brew.sh/)
+
+```
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Install Git and solc (the Solidity compiler) and optionally NVM, the Node.js Version Manager
+```
+$ brew install git 
+$ brew install solidity
+# optional:
+$ brew install nvm
+```
+
 
 # Windows
 
-The following Windows setup goes faster when one utilizes Chocolatey (a Windows Package Manager).
+The following Windows setup goes faster when using [Chocolatey](https://chocolatey.org/) (a Windows Package Manager).
 
 Required software packages:
 * Git
@@ -58,8 +85,8 @@ Open up PowerShell or cmd:
 
 4. Run: `choco install git.install`
 5. Run: `choco install nvm` 
-6. Run: `nvm install 11.3`
-7. Run: `nvm use 11.3`
+6. Run: `nvm install 11`
+7. Run: `nvm use 11`
 
 Verify node is working via: `node --version`.
 
@@ -72,8 +99,4 @@ Note: You may have to restart cmd/Powershell or refresh your environment (`refre
 
 At this point, `yarn install` should run successfully. 
 
-Follow the rest of the steps located in the [README](../#executing) to run Hopr
-
-
-
-
+Follow the rest of the steps located in the [README](../#get-hopr) to run Hopr
