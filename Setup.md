@@ -1,14 +1,14 @@
 🚧 Setup required per your environment  👷‍♂️
 
 ## Table of contents
-- [PrivateKeyGeneration](#privatekeygeneration)
+- [Private Key Generation](#private-key-generation)
 - [Infura](#infura)
-- [Linux](#linux)
-- [Mac / OSX](#mac--osx)
+- [Ubuntu](#ubuntu)
+- [macOS](#macos)
 - [Windows](#windows)
   - [Prepping Node 11.X](#prepping-node-11x)
 
-# PrivateKeyGeneration
+# Private Key Generation
 This step is only required for the public testnet (seriously, try the local testnet first!), the local testnet works with default accounts which are already set up in the default `.env` file and with the accounts that Ganache automatically credited for you.
 
 1. Navigate to [Vanity ETH](https://vanity-eth.tk/) to quickly create a `testnet` Ethereum key pair value. 
@@ -31,7 +31,7 @@ Note: it is heavily recommended to **NOT** use this account for mainnet ether as
 3. Create a new project (near the top mid of the webpage) and name it `Hopr`
 4. Save your `Project ID` (aka API Key)
 
-# Linux
+# Ubuntu
 These instructions were tested for Ubuntu 18.04 but might work for other versions in a similar fashion.
 
 1. Install [yarn](https://yarnpkg.com/lang/en/docs/install/#debian-stable)
@@ -62,7 +62,7 @@ Now close the console and open it again and check if nvm is working
 apt install python
 ```
 
-# Mac / OSX
+# macOS
 
 Required software packages:
 * XCode Command-Line Tools
