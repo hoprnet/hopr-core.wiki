@@ -5,9 +5,7 @@
 - [Infura](#infura)
 - [Linux](#linux)
 - [Mac / OSX](#mac--osx)
-  - [Instruction](#instruction)
 - [Windows](#windows)
-  - [Instructions:](#instructions)
   - [Prepping Node 11.X](#prepping-node-11x)
 
 # PrivateKeyGeneration
@@ -33,6 +31,35 @@ Note: it is heavily recommended to **NOT** use this account for mainnet ether as
 4. Save your `Project ID` (aka API Key)
 
 # Linux
+These instructions were tested for Ubuntu 18.04 but might work for other versions in a similar fashion.
+
+1. Install [yarn](https://yarnpkg.com/lang/en/docs/install/#debian-stable)
+```
+# curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+# echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+# sudo apt update && sudo apt install yarn -y
+```
+You can ensure that yarn is available
+```
+# yarn -v
+1.21.1
+```
+
+2. Install [nvm](https://github.com/nvm-sh/nvm#install--update-script)
+Make sure to get the latest version from the link above as this might not be the latest version:
+```
+# curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
+```
+Now close the console and open it again and check if nvm is working
+```
+# nvm --version
+0.35.2
+```
+
+3. Install Python
+```
+apt install python
+```
 
 # Mac / OSX
 
@@ -40,8 +67,6 @@ Required software packages:
 * XCode Command-Line Tools
 * Git
 * solc (Solidity Compiler)
-
-## Instruction
 
 Open a terminal and run `xcode-select --install` and/or follow these [instructions](https://railsapps.github.io/xcode-command-line-tools.html) to install the XCode Command-line tools.
 
@@ -74,8 +99,6 @@ Required software packages:
 * Windows Build Tools
 * Visual Studio Code (recommended or your IDE of choice)
 * solc (Solidity Compiler)
-
-## Instructions:
 
 1. Install: [Chocolatey](https://chocolatey.org/install)
 2. Install [solc](https://www.codeooze.com/blockchain/solc-hello-world/)
