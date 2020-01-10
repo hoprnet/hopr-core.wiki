@@ -4,6 +4,10 @@
 - [Private Key Generation](#private-key-generation)
 - [Infura](#infura)
 - [Ubuntu](#ubuntu)
+  - [yarn](#yarn)
+  - [nvm](#nvm)
+  - [build-essential](#build-essential)
+  - [Python](#python)
 - [macOS](#macos)
 - [Windows](#windows)
   - [Prepping Node 11.X](#prepping-node-11x)
@@ -34,7 +38,8 @@ Note: it is heavily recommended to **NOT** use this account for mainnet ether as
 # Ubuntu
 These instructions were tested for Ubuntu 18.04 but might work for other versions in a similar fashion.
 
-1. Install [yarn](https://yarnpkg.com/lang/en/docs/install/#debian-stable)
+## yarn
+Install [yarn](https://yarnpkg.com/lang/en/docs/install/#debian-stable)
 ```
 # curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
 # echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
@@ -46,7 +51,8 @@ You can ensure that yarn is available
 1.21.1
 ```
 
-2. Install [nvm](https://github.com/nvm-sh/nvm#install--update-script)
+## nvm
+Install [nvm](https://github.com/nvm-sh/nvm#install--update-script)
 Make sure to get the latest version from the link above as this might not be the latest version:
 ```
 # curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
@@ -57,9 +63,16 @@ Now close the console and open it again and check if nvm is working
 0.35.2
 ```
 
-3. Install Python
+## build-essential
+Install the build-essential which contains various dependencies required to build HOPR:
 ```
-apt install python
+apt install build-essential -y
+```
+
+## Python
+Install Python
+```
+apt install python -y
 ```
 
 # macOS
