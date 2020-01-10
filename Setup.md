@@ -1,8 +1,6 @@
 🚧 Setup required per your environment  👷‍♂️
 
 ## Table of contents
-- [Private Key Generation](#private-key-generation)
-- [Infura](#infura)
 - [Ubuntu](#ubuntu)
   - [yarn](#yarn)
   - [nvm](#nvm)
@@ -11,29 +9,8 @@
 - [macOS](#macos)
 - [Windows](#windows)
   - [Prepping Node 11.X](#prepping-node-11x)
-
-# Private Key Generation
-This step is only required for the public testnet (seriously, try the local testnet first!), the local testnet works with default accounts which are already set up in the default `.env` file and with the accounts that Ganache automatically credited for you.
-
-1. Navigate to [Vanity ETH](https://vanity-eth.tk/) to quickly create a `testnet` Ethereum key pair value. 
-2. Scroll to the bottom, click `generate`
-3. Click to show and access the `private key` value
-4. Copy both the public address and private key into the `.env` file - make sure to prefix both address and private key with `0x` (the vanity generator does not do this)ˆ
-```
-    "fundAccountEthAddress": "YOUR_ETHEREUM_ADDRESS",
-    "fundAccountPrivateKey": "YOUR_PRIVATE_KEY"
-```
-
-Now either visit the [Kovan faucet](https://gitter.im/kovan-testnet/faucet#) or the [Ropsten facuet](https://faucet.ropsten.be/) to get some free testnet Ether or send yourself some from another account. If you do not have the address associated with the private key in your `.env` file, you can use tools such as [MyEtherWallet](https://www.myetherwallet.com/access-my-wallet) to get the address from a private key.
-
-Note: it is heavily recommended to **NOT** use this account for mainnet ether as the private key is stored unencrypted in a text file! For development purposes only!
-
-# Infura
-
-1. Navigate to [Infura](https://infura.io) to create a new account or login with your existing account.
-2. If you're not already, navigate to your `Dashboard`
-3. Create a new project (near the top mid of the webpage) and name it `Hopr`
-4. Save your `Project ID` (aka API Key)
+- [Private Key Generation](#private-key-generation)
+- [Infura](#infura)
 
 # Ubuntu
 These instructions were tested for Ubuntu 18.04 but might work for other versions in a similar fashion.
@@ -137,3 +114,27 @@ Note: You may have to restart cmd/Powershell or refresh your environment (`refre
 At this point, `yarn install` should run successfully. 
 
 Follow the rest of the steps located in the [README](../#get-hopr) to run Hopr
+
+
+# Private Key Generation
+This step is only required for the public testnet (seriously, try the local testnet first!), the local testnet works with default accounts which are already set up in the default `.env` file and with the accounts that Ganache automatically credited for you.
+
+1. Navigate to [Vanity ETH](https://vanity-eth.tk/) to quickly create a `testnet` Ethereum key pair value. 
+2. Scroll to the bottom, click `generate`
+3. Click to show and access the `private key` value
+4. Copy both the public address and private key into the `.env` file - make sure to prefix both address and private key with `0x` (the vanity generator does not do this)ˆ
+```
+    "fundAccountEthAddress": "YOUR_ETHEREUM_ADDRESS",
+    "fundAccountPrivateKey": "YOUR_PRIVATE_KEY"
+```
+
+Now either visit the [Kovan faucet](https://gitter.im/kovan-testnet/faucet#) or the [Ropsten facuet](https://faucet.ropsten.be/) to get some free testnet Ether or send yourself some from another account. If you do not have the address associated with the private key in your `.env` file, you can use tools such as [MyEtherWallet](https://www.myetherwallet.com/access-my-wallet) to get the address from a private key.
+
+Note: it is heavily recommended to **NOT** use this account for mainnet ether as the private key is stored unencrypted in a text file! For development purposes only!
+
+# Infura
+
+1. Navigate to [Infura](https://infura.io) to create a new account or login with your existing account.
+2. If you're not already, navigate to your `Dashboard`
+3. Create a new project (near the top mid of the webpage) and name it `Hopr`
+4. Save your `Project ID` (aka API Key)
