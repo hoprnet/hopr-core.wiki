@@ -85,11 +85,11 @@ Before running HOPR on Windows, several dependencies need to be installed, some 
 
 1. Install the [VS Code](https://code.visualstudio.com/download) development environment by downloading it and executing the installer with all default settings
 2. Install [Chocolatey](https://chocolatey.org/install) to install other packages:
-2.1 Open the `Windows power shell` from start menu as administrator (right click it and select `Run as administrator`)
-2.2 Run `Get-ExecutionPolicy`, if it returns `Restricted`, then run `Set-ExecutionPolicy AllSigned` and hit `a` to confirm.
-2.3 Install chocolatey:  `Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))` (copy-paste this from the website linked above).
+   1. Open the `Windows power shell` from start menu as administrator (right click it and select `Run as administrator`)
+   2. Run `Get-ExecutionPolicy`, if it returns `Restricted`, then run `Set-ExecutionPolicy AllSigned` and hit `a` to confirm.
+   3. Install chocolatey:  `Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))` (copy-paste this from the website linked above).
 3. Go back ot Install git command line tools: `choco install git.install -y`
-4. Install the node version manager: `choco install nvm -y` `
+4. Install the node version manager: `choco install nvm -y`
 5. Close powershell and open it again as administrator
 6. Now install a recent node version: `nvm install 11.15`
 7. Finally use that node version: `nvm use 11.15`
