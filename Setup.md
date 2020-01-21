@@ -8,7 +8,6 @@
   - [Python](#python)
 - [macOS](#macos)
 - [Windows](#windows)
-  - [Prepping Node 11.X](#prepping-node-11x)
 - [Private Key Generation](#private-key-generation)
 - [Infura](#infura)
 
@@ -82,39 +81,29 @@ $ brew install nvm
 
 # Windows
 
-The following Windows setup goes faster when using [Chocolatey](https://chocolatey.org/) (a Windows Package Manager).
+Before running HOPR on Windows, several dependencies need to be installed, some of which might already be available on your computer. The installation needs to be done with administrator privileges in the Windows power shell, while running HOPR can be done without administrator rights.
 
-Required software packages:
-* Git
-* Node (using [NVM](https://github.com/coreybutler/nvm-windows) to install and manage node versions)
-* Windows Build Tools
-* Visual Studio Code (recommended or your IDE of choice)
-* solc (Solidity Compiler)
+1. Install the [VS Code](https://code.visualstudio.com/download) development environment by downloading it and executing the installer with all default settings
+2. Install [Chocolatey](https://chocolatey.org/install) to install other packages:
+2.1 Open the `Windows power shell` from start menu as administrator (right click it and select `Run as administrator`)
+2.2 Run `Get-ExecutionPolicy`, if it returns `Restricted`, then run `Set-ExecutionPolicy AllSigned` and hit `a` to confirm.
+2.3 Install chocolatey:  `Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))` (copy-paste this from the website linked above).
+3. Go back ot Install git command line tools: `choco install git.install -y`
+4. Install the node version manager: `choco install nvm -y` `
+5. Close powershell and open it again as administrator
+6. Now install a recent node version: `nvm install 11.15`
+7. Finally use that node version: `nvm use 11.15`
+8. Install yarn: `npm install --global yarn`
+9. Install a bunch of build tools (this might take a around minutes): `npm install --global windows-build-tools` 
 
-1. Install: [Chocolatey](https://chocolatey.org/install)
-2. Install [solc](https://www.codeooze.com/blockchain/solc-hello-world/)
-3. Install [VS Code](https://code.visualstudio.com/download)
-
-Open up PowerShell or cmd:
-
-4. Run: `choco install git.install`
-5. Run: `choco install nvm` 
-6. Run: `nvm install 11`
-7. Run: `nvm use 11`
-
-Verify node is working via: `node --version`.
-
-Note: You may have to restart cmd/Powershell or refresh your environment (`refreshenv`) in between the steps above.
-
-## Prepping Node 11.X
-
-8. Run: `npm install --global windows-build-tools`
-9. Run: `npm install --global yarn`
+Notes:
+1. You may have to restart cmd/Powershell or refresh your environment (`refreshenv`) in between the steps above.
+2. If any of the steps stalls for over 5 minuted, terminate the process via `Ctrl` + `c` and start it again.
+3. On first startup of `node startTestnet` (see [README](../#get-hopr)) the Windows firewall presents a warning that you can simply confirm to grant access to the network.
 
 At this point, `yarn install` should run successfully. 
 
-Follow the rest of the steps located in the [README](../#get-hopr) to run Hopr
-
+Follow the rest of the steps located in the [README](../#get-hopr) to run Hopr, you can do so in normal Windows power shell (without administrator rights).
 
 # Private Key Generation
 This step is only required for the public testnet (seriously, try the local testnet first!), the local testnet works with default accounts which are already set up in the default `.env` file and with the accounts that Ganache automatically credited for you.
